@@ -1,0 +1,3 @@
+1. Master Node.js and Express.js for building scalable APIs.
+2. Become proficient in database design and SQL/NoSQL querying.
+3. Successfully implement secure authentication and authorization flows (JWT, OAuth).
